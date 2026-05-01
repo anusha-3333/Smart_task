@@ -1,0 +1,17 @@
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Application.deps.json
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Application.dll
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Application.pdb
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Domain.dll
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Infrastructure.dll
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Domain.pdb
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\bin\Debug\net10.0\SmartTask.Infrastructure.pdb
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.csproj.AssemblyReference.cache
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.AssemblyInfoInputs.cache
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.AssemblyInfo.cs
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.csproj.CoreCompileInputs.cache
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTas.57C526BF.Up2Date
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.dll
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\refint\SmartTask.Application.dll
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\SmartTask.Application.pdb
+C:\Users\Anusha Darphal\source\repos\SmartTaskSolution\SmartTask.Application\obj\Debug\net10.0\ref\SmartTask.Application.dll

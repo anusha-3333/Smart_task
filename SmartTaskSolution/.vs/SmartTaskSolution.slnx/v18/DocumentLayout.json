@@ -1,0 +1,430 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|solutionrelative:smarttask.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|solutionrelative:smarttask\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.application\\services\\duetaskcheckerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|solutionrelative:smarttask.application\\services\\duetaskcheckerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8B09FE8-B060-D28C-C2F3-77EE7E9E9D81}|SmartTask.Infrastructure\\SmartTask.Infrastructure.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8B09FE8-B060-D28C-C2F3-77EE7E9E9D81}|SmartTask.Infrastructure\\SmartTask.Infrastructure.csproj|solutionrelative:smarttask.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|solutionrelative:smarttask.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF6EA62A-B26D-7B71-348E-F4DB4AAEAD26}|SmartTask.Domain\\SmartTask.Domain.csproj|solutionrelative:smarttask.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.application\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|solutionrelative:smarttask.application\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|solutionrelative:smarttask.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|solutionrelative:smarttask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|solutionrelative:smarttask\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|solutionrelative:smarttask\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.application\\smarttask.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|solutionrelative:smarttask.application\\smarttask.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D5B0DD7-5A24-F08E-53EB-AC38CF5CAA1C}|SmartTask.Application\\SmartTask.Application.csproj|solutionrelative:smarttask.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask\\smarttask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8456B4BB-7A6B-BB19-2BE4-95CF13BA7EBA}|SmartTask\\SmartTask.csproj|solutionrelative:smarttask\\smarttask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|c:\\users\\anusha darphal\\source\\repos\\smarttasksolution\\smarttask.ui\\pages\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D61D27-5462-4069-235C-B6A7FD654E0B}|SmartTask.UI\\SmartTask.UI.csproj|solutionrelative:smarttask.ui\\pages\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 269,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 260,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "SmartTask.Domain\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "SmartTask.Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:10:17.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SmartTask.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SmartTask.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:10:41.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DueTaskCheckerService.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\DueTaskCheckerService.cs",
+              "RelativeDocumentMoniker": "SmartTask.Application\\Services\\DueTaskCheckerService.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\DueTaskCheckerService.cs",
+              "RelativeToolTip": "SmartTask.Application\\Services\\DueTaskCheckerService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAnwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:51:28.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "SmartTask\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "SmartTask\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:57:14.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "SmartTask.Domain\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "SmartTask.Domain\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:32:25.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "SmartTask.Application\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\NotificationService.cs",
+              "RelativeToolTip": "SmartTask.Application\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:58:02.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SmartTask.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "SmartTask.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:12:57.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Program.cs",
+              "RelativeDocumentMoniker": "SmartTask\\Program.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Program.cs",
+              "RelativeToolTip": "SmartTask\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:51:24.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "SmartTask.Domain\\Entities\\Notification.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Domain\\Entities\\Notification.cs",
+              "RelativeToolTip": "SmartTask.Domain\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:33:09.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SmartTask\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SmartTask\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:06:02.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Program.cs",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Program.cs",
+              "RelativeToolTip": "SmartTask.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:18:58.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\appsettings.json",
+              "RelativeDocumentMoniker": "SmartTask\\appsettings.json",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\appsettings.json",
+              "RelativeToolTip": "SmartTask\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T17:52:48.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SmartTask.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\SmartTask.Application.csproj",
+              "RelativeDocumentMoniker": "SmartTask.Application\\SmartTask.Application.csproj",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\SmartTask.Application.csproj",
+              "RelativeToolTip": "SmartTask.Application\\SmartTask.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-28T05:51:50.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Index.cshtml",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAqwIsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:14:06.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "SmartTask.Application\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Application\\Services\\TaskService.cs",
+              "RelativeToolTip": "SmartTask.Application\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:56:42.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "SmartTask.UI\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "SmartTask.UI\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-20T18:01:33.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DashBoard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\DashBoard.cshtml",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\DashBoard.cshtml",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\DashBoard.cshtml",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\DashBoard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T18:03:11.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SmartTask.csproj",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\SmartTask.csproj",
+              "RelativeDocumentMoniker": "SmartTask\\SmartTask.csproj",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask\\SmartTask.csproj",
+              "RelativeToolTip": "SmartTask\\SmartTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T18:05:04.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Auth\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Auth\\Login.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:59:10.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Login.cshtml",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T17:58:53.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Auth\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Auth\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:56:49.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Auth\\Register.cshtml",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T17:56:24.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Tasks.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Tasks.cshtml",
+              "RelativeDocumentMoniker": "SmartTask.UI\\Pages\\Tasks.cshtml",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.UI\\Pages\\Tasks.cshtml",
+              "RelativeToolTip": "SmartTask.UI\\Pages\\Tasks.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T17:23:21.671Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 140,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260501050617_adddue.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs",
+              "RelativeDocumentMoniker": "SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs",
+              "ToolTip": "C:\\Users\\Anusha Darphal\\source\\repos\\SmartTaskSolution\\SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs",
+              "RelativeToolTip": "SmartTask.Infrastructure\\Migrations\\20260501050617_adddue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:06:18.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

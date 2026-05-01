@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SmartTask.Application/SmartTask.Application.csproj" />
+  <Project Path="SmartTask.Domain/SmartTask.Domain.csproj" />
+  <Project Path="SmartTask.Infrastructure/SmartTask.Infrastructure.csproj" />
+  <Project Path="SmartTask.UI/SmartTask.UI.csproj" />
+  <Project Path="SmartTask/SmartTask.csproj" />
+</Solution>

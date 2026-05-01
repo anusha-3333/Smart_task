@@ -1,0 +1,140 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Smart Task Dashboard";
+}
+
+<h2>🚀 Smart Task Manager</h2>
+
+<!-- LOGIN / REGISTER -->
+<div style="border:1px solid #ccc; padding:15px; margin-bottom:20px;">
+    <h3>Login / Register</h3>
+
+    <input id="username" placeholder="Username" /><br /><br />
+    <input id="email" placeholder="Email" /><br /><br />
+    <input id="password" placeholder="Password" type="password" /><br /><br />
+
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <p id="authMessage"></p>
+</div>
+
+<!-- ADD TASK -->
+<div style="border:1px solid #ccc; padding:15px; margin-bottom:20px;">
+    <h3>Add Task</h3>
+
+    <input id="title" placeholder="Title" /><br /><br />
+    <input id="desc" placeholder="Description" /><br /><br />
+    <input id="deadline" type="date" /><br /><br />
+    <input id="priority" placeholder="Priority (High/Medium/Low)" /><br /><br />
+    <input id="userId" placeholder="UserId" /><br /><br />
+
+    <button onclick="addTask()">Add Task</button>
+</div>
+
+<!-- TASK LIST -->
+<div style="border:1px solid #ccc; padding:15px;">
+    <h3>📋 Tasks</h3>
+    <button onclick="loadTasks()">Load Tasks</button>
+    <ul id="taskList"></ul>
+</div>
+
+<script>
+    const baseUrl = "https://localhost:7003/api";
+
+    // REGISTER
+    async function register() {
+        const res = await fetch(`${baseUrl}/auth/register`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                username: document.getElementById("username").value,
+                email: document.getElementById("email").value,
+                password: document.getElementById("password").value
+            })
+        });
+
+        document.getElementById("authMessage").innerText = await res.text();
+    }
+
+    // LOGIN
+    async function login() {
+        const res = await fetch(`${baseUrl}/auth/login`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                email: document.getElementById("email").value,
+                password: document.getElementById("password").value
+            })
+        });
+
+        const data = await res.json();
+        document.getElementById("authMessage").innerText = "Welcome " + data.username;
+    }
+
+    // ADD TASK
+    async function addTask() {
+        await fetch(`${baseUrl}/tasks`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                title: document.getElementById("title").value,
+                description: document.getElementById("desc").value,
+                deadline: document.getElementById("deadline").value,
+                priority: document.getElementById("priority").value,
+                status: "Pending",
+                userId: parseInt(document.getElementById("userId").value)
+            })
+        });
+
+        alert("Task Added!");
+        loadTasks();
+    }
+
+    // LOAD TASKS
+    async function loadTasks() {
+        const res = await fetch(`${baseUrl}/tasks`);
+        const data = await res.json();
+
+        const list = document.getElementById("taskList");
+        list.innerHTML = "";
+
+        data.forEach(task => {
+            const li = document.createElement("li");
+
+            li.innerHTML = `
+                <b>${task.title}</b> (${task.status}) - ${task.priority}
+                <button onclick="deleteTask(${task.id})">Delete</button>
+                <button onclick="completeTask(${task.id})">Complete</button>
+            `;
+
+            list.appendChild(li);
+        });
+    }
+
+    // DELETE TASK
+    async function deleteTask(id) {
+        await fetch(`${baseUrl}/tasks/${id}`, {
+            method: "DELETE"
+        });
+
+        loadTasks();
+    }
+
+    // UPDATE TASK (MARK COMPLETE)
+    async function completeTask(id) {
+        const res = await fetch(`${baseUrl}/tasks/${id}`);
+        const task = await res.json();
+
+        task.status = "Completed";
+
+        await fetch(`${baseUrl}/tasks`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(task)
+        });
+
+        loadTasks();
+    }
+</script>
